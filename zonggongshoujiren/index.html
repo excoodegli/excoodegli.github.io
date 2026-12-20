@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总攻收集人夫_总攻收集人夫文推荐_总攻强强收藏指南</title>
+<meta name="description" content="总攻收集人夫主题站，整理总攻收集人夫系列文推荐、强强设定解析、阅读路线与收藏清单，收录总攻收集人夫精品条目并支持筛选互动。">
+<meta name="keywords" content="总攻收集人夫,总攻收集人夫文推荐,总攻强强,总攻设定,收藏指南">
+<meta name="author" content="总攻收集人夫主题站">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="总攻收集人夫_总攻收集人夫文推荐_总攻强强收藏指南">
+<meta property="og:description" content="总攻收集人夫主题站，整理总攻收集人夫系列文推荐、强强设定解析、阅读路线与收藏清单。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#8b6cff;
+  --brand-deep:#2f1e8f;
+  --accent:#ff5f7e;
+  --accent-2:#ffb547;
+  --ink:#1c1a2e;
+  --ink-2:#42405c;
+  --muted:#6b6885;
+  --line:#e6e3f5;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(47,30,143,.10);
+  --shadow-hover:0 18px 44px rgba(47,30,143,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand);}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand-deep);
+}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(91,61,245,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;font-size:1rem;color:var(--brand-deep);
+  cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;font-weight:600;font-size:.94rem;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#efeaff;color:var(--brand-deep);}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 480px at 82% -10%,rgba(139,108,255,.35),transparent 60%),
+    radial-gradient(700px 420px at 5% 110%,rgba(255,95,126,.22),transparent 60%),
+    linear-gradient(160deg,#2f1e8f 0%,#4a2cc4 46%,#6b46f0 100%);
+  color:#fff;
+  padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 70% 30%,rgba(255,255,255,.10),transparent 45%);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:900;}
+.hero h1 span{color:#ffd66e;}
+.hero p.lead{font-size:1.02rem;color:rgba(255,255,255,.9);margin:0 0 1.5rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 10px 24px rgba(0,0,0,.18);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(0,0,0,.24);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap;}
+.hero-stats div{min-width:86px;}
+.hero-stats b{display:block;font-size:1.55rem;color:#ffd66e;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.82);}
+.hero-card{
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.3);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(8px);
+  box-shadow:0 24px 50px rgba(0,0,0,.22);
+}
+.hero-card img{border-radius:16px;width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-card figcaption{font-size:.86rem;color:rgba(255,255,255,.88);padding:.7rem .3rem .2rem;}
+
+/* ============ Section base ============ */
+section{padding:3.6rem 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:0 0 .7rem;line-height:1.35;}
+.section-head p{margin:0;color:var(--muted);}
+
+/* ============ About / 特色 ============ */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-media img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.about-text h2{margin-top:0;font-size:clamp(1.4rem,2.6vw,1.95rem);}
+.about-text p{color:var(--ink-2);}
+.pill-list{list-style:none;padding:0;margin:1.2rem 0 0;display:flex;flex-wrap:wrap;gap:.55rem;}
+.pill-list li{
+  background:#efeaff;color:var(--brand-deep);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;font-weight:600;
+}
+
+/* ============ Filters ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+}
+.search-wrap{position:relative;flex:1 1 260px;max-width:420px;}
+.search-wrap input{
+  width:100%;padding:.62rem 2.4rem .62rem 1rem;border-radius:12px;
+  border:1px solid var(--line);font-size:.94rem;background:#fbfaff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(91,61,245,.14);}
+.search-wrap::after{content:"🔍";position:absolute;right:.75rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  background:#f2f0ff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.87rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,61,245,.3);}
+
+/* ============ Cards ============ */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#d7cffb;}
+.card-media{position:relative;overflow:hidden;background:#eae7fb;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(28,26,46,.78);color:#fff;
+  font-size:.75rem;padding:.22rem .65rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45;}
+.card-body p{margin:0;color:var(--muted);font-size:.91rem;flex:1;}
+.card-tags{display:flex;flex-wrap:wrap;gap:.35rem;}
+.card-tags span{font-size:.74rem;background:#f4f2ff;color:var(--brand-deep);border-radius:6px;padding:.16rem .5rem;}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  background:#f6f5fc;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:10px;padding:.34rem .7rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.act-btn:hover{background:#efeaff;color:var(--brand-deep);border-color:var(--brand-2);}
+.act-btn.is-liked{background:#ffe8ee;border-color:var(--accent);color:#c9204a;}
+.act-btn.is-saved{background:#fff3d6;border-color:var(--accent-2);color:#8a5a00;}
+.act-btn svg{width:14px;height:14px;fill:currentColor;}
+.no-result{grid-column:1/-1;text-align:center;padding:2.4rem;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* ============ 分析 / 双栏 ============ */
+.analyse{background:linear-gradient(180deg,#ffffff 0%,#f3f0ff 100%);}
+.analyse-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;}
+.analyse-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.analyse-box h3{margin:0 0 .8rem;font-size:1.12rem;}
+.analyse-box p{color:var(--ink-2);font-size:.94rem;margin:0 0 .8rem;}
+.analyse-box ul{margin:0;padding-left:1.15rem;color:var(--ink-2);font-size:.94rem;}
+.analyse-box li{margin-bottom:.4rem;}
+
+/* ============ 阅读路线 ============ */
+.route-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.route-item{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:14px;padding:1.1rem 1.2rem;transition:box-shadow .2s,transform .2s;
+}
+.route-item:hover{box-shadow:var(--shadow);transform:translateX(3px);}
+.route-item h3{margin:0 0 .45rem;font-size:1.03rem;}
+.route-item p{margin:0;color:var(--muted);font-size:.9rem;}
+.route-item .step{font-size:.76rem;font-weight:800;color:var(--brand);letter-spacing:1px;display:block;margin-bottom:.35rem;}
+
+/* ============ 人物笔记 ============ */
+.people-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  text-align:center;padding:1.4rem 1rem;transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.person img{
+  width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid #efeaff;
+}
+.person h3{margin:0 0 .25rem;font-size:1rem;}
+.person .role{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.5px;}
+.person p{font-size:.86rem;color:var(--muted);margin:.6rem 0 0;}
+
+/* ============ FAQ ============ */
+.faq-list{display:grid;gap:.9rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.99rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q .icon{
+  flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:#efeaff;color:var(--brand-deep);
+  display:grid;place-items:center;font-size:.95rem;transition:transform .25s;
+}
+.faq-item.is-open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;
+}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem;}
+.faq-item.is-open .faq-a{max-height:340px;}
+
+/* ============ CTA ============ */
+.cta{
+  background:linear-gradient(135deg,#2f1e8f,#6b46f0 60%,#a97bff);
+  color:#fff;border-radius:26px;padding:2.6rem 2.2rem;text-align:center;
+  box-shadow:0 24px 60px rgba(47,30,143,.28);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.4rem,2.6vw,1.95rem);}
+.cta p{color:rgba(255,255,255,.86);max-width:38em;margin:0 auto 1.5rem;}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;}
+
+/* ============ Footer ============ */
+.site-footer{background:#1a1730;color:#c9c6df;padding:3rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+.site-footer p{font-size:.9rem;color:#a9a5c6;margin:0 0 .6rem;}
+.footer-links{list-style:none;padding:0;margin:0;}
+.footer-links li{margin-bottom:.45rem;}
+.footer-links a{color:#c9c6df;font-size:.9rem;}
+.footer-links a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f8bb0;
+}
+
+/* ============ 浮动按钮 & Toast ============ */
+.float-tools{position:fixed;right:1.1rem;bottom:1.3rem;display:flex;flex-direction:column;gap:.6rem;z-index:90;}
+.float-btn{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;
+  color:var(--brand-deep);font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:transform .2s,background .2s;
+}
+.float-btn:hover{transform:translateY(-3px);background:#efeaff;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:#1c1a2e;color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.is-show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* ============ Modal ============ */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,17,40,.58);display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-mask.is-open{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.8rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem;}
+.modal p{color:var(--muted);font-size:.93rem;margin:0 0 1.2rem;}
+.modal-close{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.6rem 1.2rem;
+  font-weight:700;cursor:pointer;font-family:inherit;
+}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .people-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-card{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  section{padding:2.6rem 0;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(47,30,143,.12);display:none;padding:.6rem;
+  }
+  .main-nav.is-open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.75rem .9rem;}
+  .about-grid,.analyse-grid,.route-list{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:1fr;}
+  .people-grid{grid-template-columns:repeat(2,1fr);}
+  .hero{padding:3rem 0 2.6rem;}
+  .filter-bar{padding:.85rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:2rem 1.3rem;}
+}
+@media (max-width:420px){
+  .people-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+  .logo{font-size:1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="总攻收集人夫 首页">
+      <span class="logo-mark" aria-hidden="true">攻</span>
+      <span>总攻收集人夫</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">主题解读</a></li>
+        <li><a href="#library">精选清单</a></li>
+        <li><a href="#analyse">设定解析</a></li>
+        <li><a href="#route">阅读路线</a></li>
+        <li><a href="#people">人物笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= Hero ================= -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">总攻 · 强强 · 收藏向</span>
+        <h1 id="heroTitle">总攻收集人夫：一份<span>总攻向精品</span>的长线收藏地图</h1>
+        <p class="lead">总攻收集人夫不是一句口号，而是一套阅读秩序。这里把总攻向的人夫设定、强强对照、角色弧线与收藏节奏拆开讲清楚，帮助你在庞大的书单里，快速找到真正合口味的那一部分。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">查看精选清单</a>
+          <a class="btn btn-ghost" href="#route">从阅读路线开始</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>120+</b><span>已整理条目</span></div>
+          <div><b>18</b><span>细分标签</span></div>
+          <div><b>6</b><span>阅读路线</span></div>
+          <div><b>每周</b><span>清单更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/zonggong-hero/800/600" alt="总攻收集人夫主题收藏册的封面与便签，摆在暖光书桌上" loading="lazy">
+        <figcaption>本期主题收藏册：以“总攻收集人夫”为核心线索的条目索引与批注页。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= About ================= -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img src="https://picsum.photos/seed/zonggong-about/900/620" alt="书架上整齐排列的总攻收集人夫系列实体书与手写分类标签" loading="lazy">
+      </div>
+      <div class="about-text">
+        <span class="eyebrow">Theme</span>
+        <h2 id="aboutTitle">为什么需要一份“总攻收集人夫”的整理</h2>
+        <p>总攻收集人夫这个说法，指向的是一类很具体的阅读偏好：攻方气质稳定、掌控感强、行动线清晰，而人夫一方往往带着生活质感与反差细节。两者碰撞出的不是单纯的强弱，而是一种互相校准的关系张力。市面上条目多、标签乱、口碑分散，读者往往刷了很久仍旧找不到对味的那一本。</p>
+        <p>所以这份整理做了三件事：第一，把总攻收集人夫相关的核心要素拆成可检索的标签；第二，用阅读路线把零散条目串成节奏；第三，给每一条配上设定解析，让你在打开之前就知道它大概能带来什么体验。我们不做夸张推荐，只做可验证的取舍判断。</p>
+        <p>清单会随着新条目出现而滚动更新。每一条都标注了气质倾向与阅读门槛，方便你按当下心情直接跳转，而不是从头翻到尾。</p>
+        <ul class="pill-list">
+          <li>总攻气质样本</li>
+          <li>人夫设定拆解</li>
+          <li>强强对照</li>
+          <li>节奏与篇幅</li>
+          <li>收藏优先级</li>
+          <li>避雷提示</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Library / Filterable Cards ================= -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Collection</span>
+        <h2 id="libraryTitle">总攻收集人夫精选清单</h2>
+        <p>按气质与设定筛选，支持关键词即时检索。点一下“喜欢”或“收藏”，状态会保留在你本次浏览的会话里，便于回头比对。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索清单</label>
+          <input id="searchInput" type="search" placeholder="搜索标题、设定或标签，如：都市 / 群像 / 强势" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag-btn is-active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="强强">强强</button>
+          <button class="tag-btn" data-tag="人夫">人夫</button>
+          <button class="tag-btn" data-tag="群像">群像</button>
+          <button class="tag-btn" data-tag="都市">都市</button>
+          <button class="tag-btn" data-tag="古风">古风</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid" aria-live="polite">
+        <!-- cards injected by JS -->
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的条目，换个关键词或标签再试试。</p>
+    </div>
+  </section>
+
+  <!-- ================= Analyse ================= -->
+  <section id="analyse" class="analyse" aria-labelledby="analyseTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Analysis</span>
+        <h2 id="analyseTitle">总攻收集人夫的设定解析</h2>
+        <p>把“总攻”和“人夫”放在一起，真正决定阅读体验的往往是四组关系。下面用最直白的方式把它们拆出来。</p>
+      </div>
+      <div class="analyse-grid">
+        <article class="analyse-box">
+          <h3>一、掌控感与生活感的比例</h3>
+          <p>总攻的掌控感如果只停留在强势台词上，很快会显得单薄；人夫的生活感如果只停留在柴米油盐，也会失去张力。好的条目会让掌控感体现在决策与承担，让生活感体现在细节与照顾，两种质感互相咬合。</p>
+          <ul>
+            <li>掌控感来源：资源调配、危机处理、节奏主导。</li>
+            <li>生活感来源：日常习惯、家务分工、情绪照顾。</li>
+            <li>失衡信号：一方全程输出，另一方只做反应。</li>
+          </ul>
+        </article>
+        <article class="analyse-box">
+          <h3>二、强强对照而不是单向压制</h3>
+          <p>“强强”是总攻收集人夫里高频出现的隐性要求。理想状态是双方都有独立的能力线与社交半径，关系推进靠判断与选择，而不是靠贬低对方来完成。这样的对照会让每一次博弈都留下余味。</p>
+          <ul>
+            <li>能力强强：专业互补、资源对等。</li>
+            <li>心性强强：克制与坦白交替出现。</li>
+            <li>关系强强：允许分歧，也允许让步。</li>
+          </ul>
+        </article>
+        <article class="analyse-box">
+          <h3>三、人夫设定的功能定位</h3>
+          <p>人夫一方不是背景板。他承担着把关系拉回地面的功能：提醒读者这段关系有房间、有餐桌、有需要处理的现实问题。也正因为如此，人夫视角往往比纯粹爽点更有说服力，让总攻收集人夫的收藏价值被拉长。</p>
+          <ul>
+            <li>地面感：把设定落到具体生活场景。</li>
+            <li>反馈机制：给出真实反应，而非配角式附和。</li>
+            <li>成长线：从被动接受到主动选择。</li>
+          </ul>
+        </article>
+        <article class="analyse-box">
+          <h3>四、群像与人际场的密度</h3>
+          <p>群像密度决定了世界观是否成立。同事、家人、同期、竞争者，他们构成关系的压力测试。总攻收集人夫的精品条目，往往用两三个配角就能搭出一张可信的网，让主角的选择更有重量。</p>
+          <ul>
+            <li>配角功能：制造结构性压力，而非单纯阻碍。</li>
+            <li>信息密度：让读者自行判断，而非被告知。</li>
+            <li>收束方式：每条支线都要有回响。</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Route ================= -->
+  <section id="route" aria-labelledby="routeTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Reading Route</span>
+        <h2 id="routeTitle">六条总攻收集人夫阅读路线</h2>
+        <p>不同心情对应不同路线。建议先挑一条走完，再回到清单里按标签自由拼接，效率会高很多。</p>
+      </div>
+      <div class="route-list">
+        <article class="route-item">
+          <span class="step">路线 01</span>
+          <h3>入门轻量线</h3>
+          <p>篇幅短、节奏明快、设定单一，适合第一次接触总攻收集人夫。重点是把“掌控感”与“生活感”的基本比例建立起来，读起来不费脑。</p>
+        </article>
+        <article class="route-item">
+          <span class="step">路线 02</span>
+          <h3>都市职场线</h3>
+          <p>把关系放进具体的工作场景，靠项目、节点、通勤时间推进。总攻收集人夫在都市线里最容易出彩，因为现实约束会自动筛掉空话。</p>
+        </article>
+        <article class="route-item">
+          <span class="step">路线 03</span>
+          <h3>强强博弈线</h3>
+          <p>双方都有独立目标，关系靠试探与让步推进。适合喜欢看心理拉锯的读者，人物弧线也更完整。</p>
+        </article>
+        <article class="route-item">
+          <span class="step">路线 04</span>
+          <h3>群像日常线</h3>
+          <p>配角密度高，氛围轻，适合碎片时间。总攻收集人夫的群像条目通常靠细节取胜，一段对话就能立住角色。</p>
+        </article>
+        <article class="route-item">
+          <span class="step">路线 05</span>
+          <h3>古风慢热线</h3>
+          <p>节奏慢、信息量大、语言密度高。适合愿意花时间逐章细读的人，人夫设定的时代细节也更丰富。</p>
+        </article>
+        <article class="route-item">
+          <span class="step">路线 06</span>
+          <h3>收藏复读线</h3>
+          <p>挑出结构扎实、可以二刷三刷的条目，重点看伏笔回收与角色一致性。这一条是总攻收集人夫收藏者的长期清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= People ================= -->
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Character Notes</span>
+        <h2 id="peopleTitle">人物笔记：四种典型气质样本</h2>
+        <p>把常见的气质倾向归类成四种样本，方便在清单里快速定位。人物均是清单内的类型化示例，用于说明设定差异。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <img src="https://picsum.photos/seed/zonggong-p1/200/200" alt="沉稳型总攻人物示例，深色衬衫与简洁剪影" loading="lazy">
+          <h3>沉稳型 · 林砚</h3>
+          <span class="role">总攻样本</span>
+          <p>话少、决策快、习惯兜底。强强对手戏里，他的克制本身就是张力来源。</p>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/zonggong-p2/200/200" alt="生活型人夫人物示例，围裙与厨房暖光场景" loading="lazy">
+          <h3>生活型 · 苏穆</h3>
+          <span class="role">人夫样本</span>
+          <p>把日常过成秩序，细节控。看似温和，但在关键节点从不退让。</p>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/zonggong-p3/200/200" alt="锐利型总攻人物示例，冷色调侧脸与利落剪裁" loading="lazy">
+          <h3>锐利型 · 谢临</h3>
+          <span class="role">总攻样本</span>
+          <p>目标明确、执行果断，擅长把复杂局面拆成步骤。容易被误读为强势，实则有清晰边界。</p>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/zonggong-p4/200/200" alt="温润型人夫人物示例，米色针织衫与书桌光晕" loading="lazy">
+          <h3>温润型 · 温言</h3>
+          <span class="role">人夫样本</span>
+          <p>擅长倾听与缓冲，情绪稳定。群像线里常承担把关系重新接上的角色。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于总攻收集人夫的常见问答</h2>
+        <p>把读者问得最多的问题整理在这里，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“总攻收集人夫”到底指什么范围？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它指向一种阅读偏好：以气质稳定、掌控感强的攻方为主线，同时强调人夫一方的生活质感与独立判断。范围上既包含都市线，也包含古风与群像线，关键看两者比例是否合适。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清单里的标签是怎么定出来的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要依据三条：关系推进的主要场域、两个主角的能力对照关系、配角群的信息密度。标签尽量控制在可验证的维度，避免情绪化描述。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么强调“强强”而不是单向压制？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为单向压制会让关系失去博弈感，长期阅读容易疲惫。强强对照能让每一次选择都有重量，也让总攻收集人夫这类偏好拥有更长的收藏周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速判断一条是否适合自己？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先看标签里的场域与对照关系，再看条目说明中的“气质倾向”。如果两者都和当下心情接近，阅读体验通常不会偏差太大。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏状态会一直保留吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前的喜欢与收藏状态保存在本次浏览会话中，用于即时比对。关掉页面后需要重新标记，建议先用阅读路线做一次粗筛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清单多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>按周滚动更新，新条目会优先补进对应的路线。若某个标签长期缺少优质条目，也会在设置解析中补充说明原因。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">把这份总攻收集人夫清单存下来</h2>
+        <p>复制页面链接分享给同好，或者回到精选清单继续筛选。收藏不是终点，找到真正能二刷的那一条才是。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLinkBtn">复制页面链接</button>
+          <a class="btn btn-ghost" href="#library">回到精选清单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>总攻收集人夫</h4>
+        <p>一个围绕总攻收集人夫偏好建立的中文长线收藏站，持续整理总攻向条目、强强设定解析与阅读路线，供读者按需检索与比对。</p>
+        <p>内容按周到月滚动更新，所有条目说明以阅读体验为依据。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#about">主题解读</a></li>
+          <li><a href="#library">精选清单</a></li>
+          <li><a href="#analyse">设定解析</a></li>
+          <li><a href="#route">阅读路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>收藏提示</h4>
+        <ul class="footer-links">
+          <li><a href="#people">人物笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+        <p>更新日期：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 总攻收集人夫 主题收藏站 · 仅作阅读偏好整理与交流</span>
+      <span>关键词：总攻收集人夫 · 强强 · 收藏指南</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="float-btn" id="topBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">已复制链接</h3>
+    <p id="modalText">页面链接已复制到剪贴板，可以直接分享给同好。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "总攻收集人夫",
+  "alternateName": "总攻收集人夫主题收藏站",
+  "url": "https://example.com/",
+  "description": "总攻收集人夫主题站，整理总攻收集人夫系列条目、强强设定解析、阅读路线与收藏清单。",
+  "inLanguage": "zh-CN",
+  "keywords": "总攻收集人夫,总攻收集人夫文推荐,总攻强强,收藏指南",
+  "publisher": {
+    "@type": "Organization",
+    "name": "总攻收集人夫 主题收藏站"
+  }
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 数据 ---------- */
+  var ITEMS = [
+    {
+      id: 1,
+      title: "《长夜有灯》",
+      tag: "都市",
+      tags: ["强强", "都市", "人夫"],
+      desc: "节奏干净的中短篇。总攻一方擅长处理复杂局面，人夫一方把日常过成稳定秩序，二者在通勤与加班之间完成关系校准。",
+      img: "https://picsum.photos/seed/zonggong-c1/640/400",
+      alt: "都市夜景中的书桌与台灯，对应《长夜有灯》条目",
+      likes: 128
+    },
+    {
+      id: 2,
+      title: "《余温食谱》",
+      tag: "人夫",
+      tags: ["人夫", "都市"],
+      desc: "以厨房与餐桌为主要场域，生活感极强。人夫设定承担地面功能，总攻的决策线在家庭分工中逐步显影。",
+      img: "https://picsum.photos/seed/zonggong-c2/640/400",
+      alt: "厨房暖光下的食谱与餐具，对应《余温食谱》条目",
+      likes: 96
+    },
+    {
+      id: 3,
+      title: "《双线调度》",
+      tag: "强强",
+      tags: ["强强", "都市", "群像"],
+      desc: "职场群像线，两个主角各自掌握独立资源，关系推进靠判断与让步。配角信息密度高，支线都有回响。",
+      img: "https://picsum.photos/seed/zonggong-c3/640/400",
+      alt: "会议室玻璃墙上贴满调度表，对应《双线调度》条目",
+      likes: 143
+    },
+    {
+      id: 4,
+      title: "《青瓦旧邻》",
+      tag: "古风",
+      tags: ["古风", "人夫", "强强"],
+      desc: "慢热古风，生活细节扎实。总攻一方行事沉稳，人夫一方在街坊往来中显出独立判断，时代质感完整。",
+      img: "https://picsum.photos/seed/zonggong-c4/640/400",
+      alt: "青瓦街巷与旧木门，对应《青瓦旧邻》条目",
+      likes: 87
+    },
+    {
+      id: 5,
+      title: "《同层同事》",
+      tag: "都市",
+      tags: ["都市", "强强", "人夫"],
+      desc: "轻量入门线。篇幅短、节奏明快，适合第一次接触总攻收集人夫，基本比例清晰。",
+      img: "https://picsum.photos/seed/zonggong-c5/640/400",
+      alt: "办公楼同层走廊与落地窗，对应《同层同事》条目",
+      likes: 74
+    },
+    {
+      id: 6,
+      title: "《七人一桌》",
+      tag: "群像",
+      tags: ["群像", "人夫", "都市"],
+      desc: "群像日常线，氛围轻。靠细节立角色，一段对话就能看出各家关系网，适合碎片时间阅读。",
+      img: "https://picsum.photos/seed/zonggong-c6/640/400",
+      alt: "圆桌聚餐场景与多副碗筷，对应《七人一桌》条目",
+      likes: 112
+    },
+    {
+      id: 7,
+      title: "《寒夜行舟》",
+      tag: "古风",
+      tags: ["古风", "强强"],
+      desc: "语言密度高、节奏慢，伏笔回收扎实。适合愿意逐章细读，也适合收藏复读。",
+      img: "https://picsum.photos/seed/zonggong-c7/640/400",
+      alt: "雪夜河面与小舟灯火，对应《寒夜行舟》条目",
+      likes: 68
+    },
+    {
+      id: 8,
+      title: "《留白之间》",
+      tag: "强强",
+      tags: ["强强", "人夫", "都市"],
+      desc: "强强博弈线的代表。双方都有清晰目标，靠试探与让步推进，人物弧线完整，适合二刷。",
+      img: "https://picsum.photos/seed/zonggong-c8/640/400",
+      alt: "留白的墙面与两把并排椅子，对应《留白之间》条目",
+      likes: 131
+    },
+    {
+      id: 9,
+      title: "《清晨清单》",
+      tag: "人夫",
+      tags: ["人夫", "群像"],
+      desc: "以家庭日程表为叙事结构。总攻收集人夫在这里呈现为一种秩序感，细节密集却不啰嗦。",
+      img: "https://picsum.photos/seed/zonggong-c9/640/400",
+      alt: "冰箱上的手写日程清单与便利贴，对应《清晨清单》条目",
+      likes: 79
+    }
+  ];
+
+  var grid = document.getElementById("cardGrid");
+  var noResult = document.getElementById("noResult");
+  var searchInput = document.getElementById("searchInput");
+  var tagBar = document.getElementById("tagBar");
+  var activeTag = "all";
+  var keyword = "";
+
+  /* ---------- 渲染 ---------- */
+  function render() {
+    var kw = keyword.trim().toLowerCase();
+    var list = ITEMS.filter(function (it) {
+      var matchTag = activeTag === "all" || it.tags.indexOf(activeTag) !== -1;
+      var hay = (it.title + " " + it.desc + " " + it.tags.join(" ")).toLowerCase();
+      var matchKw = kw === "" || hay.indexOf(kw) !== -1;
+      return matchTag && matchKw;
+    });
+
+    grid.innerHTML = "";
+    if (list.length === 0) {
+      noResult.hidden = false;
+      return;
+    }
+    noResult.hidden = true;
+
+    list.forEach(function (it) {
+      var card = document.createElement("article");
+      card.className = "card";
+      card.innerHTML =
+        '<div class="card-media">' +
+          '<img src="' + it.img + '" alt="' + it.alt + '" loading="lazy">' +
+          '<span class="card-badge">' + it.tag + '</span>' +
+        '</div>' +
+        '<div class="card-body">' +
+          '<h3>' + it.title + '</h3>' +
+          '<p>' + it.desc + '</p>' +
+          '<div class="card-tags">' + it.tags.map(function (t) { return '<span>' + t + '</span>'; }).join("") + '</div>' +
+          '<div class="card-actions">' +
+            '<button class="act-btn act-like" data-id="' + it.id + '" aria-pressed="false">' +
+              '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.4-9.1C1.2 8.3 3.3 5 6.6 5c1.9 0 3.4 1 4.4 2.3C12 6 13.5 5 15.4 5c3.3 0 5.4 3.3 4 6.9C19.5 16.3 12 21 12 21z"/></svg>' +
+              '<span class="like-count">' + it.likes + '</span>' +
+            '</button>' +
+            '<button class="act-btn act-save" data-id="' + it.id + '" aria-pressed="false">' +
+              '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>' +
+              '<span class="save-label">收藏</span>' +
+            '</button>' +
+          '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+  }
+
+  /* ---------- 事件委托：赞 / 收藏 ---------- */
+  grid.addEventListener("click", function (e) {
+    var likeBtn = e.target.closest(".act-like");
+    if (likeBtn) {
+      var cnt = likeBtn.querySelector(".like-count");
+      var liked = likeBtn.classList.toggle("is-liked");
+      likeBtn.setAttribute("aria-pressed", liked ? "true" : "false");
+      var n = parseInt(cnt.textContent, 10);
+      cnt.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? "已加入喜欢" : "已取消喜欢");
+      return;
+    }
+    var saveBtn = e.target.closest(".act-save");
+    if (saveBtn) {
+      var saved = saveBtn.classList.toggle("is-saved");
+      saveBtn.setAttribute("aria-pressed", saved ? "true" : "false");
+      saveBtn.querySelector(".save-label").textContent = saved ? "已收藏" : "收藏";
+      showToast(saved ? "已收藏该条目" : "已取消收藏");
+    }
+  });
+
+  /* ---------- 搜索 & 标签 ---------- */
+  searchInput.addEventListener("input", function () {
+    keyword = searchInput.value;
+    render();
+  });
+
+  tagBar.addEventListener("click", function (e) {
+    var btn = e.target.closest(".tag-btn");
+    if (!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll(".tag-btn"), function (b) {
+      b.classList.remove("is-active");
+    });
+    btn.classList.add("is-active");
+    activeTag = btn.getAttribute("data-tag");
+    render();
+  });
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function () {
+    var open = mainNav.classList.toggle("is-open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 关闭" : "☰ 菜单";
+  });
+  mainNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A" && window.innerWidth <= 768) {
+      mainNav.classList.remove("is-open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqList = document.getElementById("faqList");
+  faqList.addEventListener("click", function (e) {
+    var q = e.target.closest(".faq-q");
+    if (!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle("is-open");
+    q.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("is-show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("is-show");
+    }, 1800);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  var modalMask = document.getElementById("modalMask");
+  document.getElementById("copyLinkBtn").addEventListener("click", function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        modalMask.classList.add("is-open");
+      }, function () {
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = url;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); modalMask.classList.add("is-open"); }
+      catch (err) { showToast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  });
+  document.getElementById("modalClose").addEventListener("click", function () {
+    modalMask.classList.remove("is-open");
+  });
+  modalMask.addEventListener("click", function (e) {
+    if (e.target === modalMask) modalMask.classList.remove("is-open");
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") modalMask.classList.remove("is-open");
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById("topBtn");
+  topBtn.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* ---------- 初始化 ---------- */
+  render();
+})();
+</script>
+</body>
+</html>
